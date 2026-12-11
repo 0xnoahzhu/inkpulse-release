@@ -1,3 +1,15 @@
 # Changelog
 
 Release notes for each Inkpulse version, newest first. Added by the release script.
+
+## 0.1.0 - 2026-12-11
+
+- First public release of Inkpulse: live Windows hardware and system monitoring for CPU, GPU, memory, NVMe/SATA drives, motherboard fans and voltages, physical network adapters, power/battery, and busiest processes
+- Bundled universal WHQL-signed PawnIO sensor driver (v2.2.0): optionally installed in the setup wizard or with one click inside Settings › About and Fans & board to unlock ring-0 CPU SMU temperatures/power and motherboard Super I/O fan headers without winget
+- Smart fan and board detection: Home, Fans & board, and sensor pickers automatically show only detected fans, valid board temperatures, and readable voltage rails
+- Customisable Home board: pick which cards appear on Home from the bottom status bar ("Cards") or Settings › General, with automatic fluid reflow
+- Taskbar control: 36 px taskbar pill aligned 1:1 with Inkway, sharing non-overlapping slots with Inkway and supporting drag-to-reorder, heat colouring, hover summary cards, and right-click pin editing
+- Game overlay, alerts and CSV recording: always-on-top OSD (Ctrl Shift O) with ETW FPS and frame-time tracking, configurable alert rules with notifications and pill flashes, and marker-enabled CSV logging
+- Solid and Glass materials across Dark and Light themes, with five accent presets and clean hover animations
+- In-app self-updater: automatically checks 0xnoahzhu/inkpulse-release (latest.json), verifies size and SHA-256, and installs updates silently
+
