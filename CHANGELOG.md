@@ -2,6 +2,11 @@
 
 Release notes for each Inkpulse version, newest first. Added by the release script.
 
+## 0.1.2 - 2026-12-11
+
+- Switches: aligned `InkSwitch` (52×30 track, 20×20 concentric knob) and `InkTraySwitch` (48×28 track, 18×18 concentric knob) with right-aligned checked margins and a crisp 1.5 px light-theme off-knob outline so checked switch knobs are never clipped on the right
+- Taskbar popups: moved the taskbar pill's hover summary card and right-click "Choose what to show" picker into dedicated frameless `HWND_TOPMOST` tool windows with an opaque `Sticker` card, scrollable sensor list, and active topmost watchdogs so they always stay above foreground apps, the taskbar, the OSD overlay, and other always-on-top controls
+
 ## 0.1.1 - 2026-12-11
 
 - Theme & accent colours: switching the accent colour now updates the entire app immediately in place across Solid and Glass materials in both Dark and Light themes, including the title and status bar edges, Home and CPU cards, sparklines and thread tiles, Fans & board team tags, sliders, search highlights, pin buttons, the taskbar pill and right-click chooser, the tray icon, and the window icon
