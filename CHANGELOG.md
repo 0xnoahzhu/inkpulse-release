@@ -2,6 +2,13 @@
 
 Release notes for each Inkpulse version, newest first. Added by the release script.
 
+## 0.1.6 - 2026-12-11
+
+- Tray & taskbar right-click popups: aligned tray menu typography (`15 px Bold` items, `18 px` icons, `26 px` display headline, `14 px` mono chips, tilted quit-confirm card) 1:1 with Inkway, and unified both the tray popup and taskbar control right-click chooser to sit `18 DIP` above the taskbar (`ShadowY = 10`)
+- Smooth telemetry refresh & fan animation: replaced XAML `Storyboard.SpeedRatio` with a monotonic forward phase integrator (`FanSpinner`) that smoothly eases RPM transitions and preserves rotation angles across rebuilds so fans never jump backward, buffered transient 1–3 tick Super I/O dropouts to prevent false page rebuilds, and locked `MinWidth` on big numbers, throughput headers and process tables to eliminate digit-change jitter
+- Split left/right independent scrollbars: replaced single whole-page scrolling with independent left and right pane scrollbars (preserving scroll positions across setting toggles and card zoom transitions) on Processes, Overlay, Taskbar, Alerts and All Sensors
+- All Sensors browser redesign: rebuilt All Sensors into a fast two-pane browser with a persistent left filter & hardware directory sidebar (instant search, Key metrics vs All details mode collapsing 40+ per-core/thread sub-rows by default with 1-click per-group expand, Taskbar/Overlay pinned filters, and live group readings) paired with high-contrast sensor cards on the right
+
 ## 0.1.5 - 2026-12-11
 
 - Overlay drag & lock companion: replaced the embedded top drag bar with a smart-positioned floating companion window ("Hold overlay to drag" hint + 1-click Lock button) that adapts to screen quadrant and overlay aspect ratio, enforced strict screen-edge clamping so the overlay never moves off-screen, and enabled flush `Y = 0` top-edge placement and bottom-right corner drag-resizing
