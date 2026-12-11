@@ -2,6 +2,10 @@
 
 Release notes for each Inkpulse version, newest first. Added by the release script.
 
+## 0.1.7 - 2026-12-11
+
+- Tray & taskbar hover cards: removed redundant "Right-click for the menu" and "Click to open · right-click to choose what shows" hint lines so hover tooltips and cards display clean telemetry readings only
+
 ## 0.1.6 - 2026-12-11
 
 - Tray & taskbar right-click popups: aligned tray menu typography (`15 px Bold` items, `18 px` icons, `26 px` display headline, `14 px` mono chips, tilted quit-confirm card) 1:1 with Inkway, and unified both the tray popup and taskbar control right-click chooser to sit `18 DIP` above the taskbar (`ShadowY = 10`)
