@@ -2,6 +2,13 @@
 
 Release notes for each Inkpulse version, newest first. Added by the release script.
 
+## 0.1.4 - 2026-12-11
+
+- In-game overlay mode: added a native DirectX 11 and DirectX 12 (`D3D11On12`) graphics hook (`InkpulseOverlay64/32.dll` + `WH_GETMESSAGE` helpers) that streams the live HUD via lock-free shared memory inside fullscreen and exclusive-fullscreen games, with QPC FPS / 1% Low / frame-time telemetry fallback, seamless desktop handoff, an opt-in game `.exe` whitelist with 1-click running-window detection, and an Anti-Cheat Guard that automatically skips protected competitive titles
+- Customizable HUD overlay: added 5 visual skins (Ink sticker, Frosted glass, Cyber neon, Light paper, Minimal HUD), 5 layouts (Grouped list, Multi-column grid, Dashboard + live graph, Horizontal bar, Hero focus), continuous 65%–175% scaling, `#1, #2…` element slot ordering, fixed-width zero-jitter metric slots, and an unlocked Drag Position Mode with 1-click Lock and persistent desktop coordinate restoration
+- UI, typography & localization alignment: aligned Simplified Chinese, Traditional Chinese, Japanese, and English terminology (`Auto`, `Solid`, `Glass`, `Live`, `Accent color`), surface/border contrast, CJK font fallback and title weights, and searchable custom dropdown menus 1:1 with Inkway
+- Tray & taskbar popups: increased Glass-mode surface opacity on the tray right-click menu, quit confirmation sticker, and taskbar hover/right-click popups so text stays crisp over bright desktop wallpapers
+
 ## 0.1.3 - 2026-12-11
 
 - Localization: added full multi-language UI translations (Follow system, English, Simplified Chinese, Traditional Chinese, and Japanese) across all pages, sensors, tray menu, taskbar pill/popups, and OSD overlay with instant live switching in Settings › General
