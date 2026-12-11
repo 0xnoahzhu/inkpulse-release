@@ -2,6 +2,13 @@
 
 Release notes for each Inkpulse version, newest first. Added by the release script.
 
+## 0.1.3 - 2026-12-11
+
+- Localization: added full multi-language UI translations (Follow system, English, Simplified Chinese, Traditional Chinese, and Japanese) across all pages, sensors, tray menu, taskbar pill/popups, and OSD overlay with instant live switching in Settings › General
+- Overlay: fixed right/bottom content clipping at Large (1.25×) scale and in One-line mode, restored the 3×2 screen-corner position grid, and reduced corner position switching latency to under 15 ms
+- Tray menu: floated the "Quit Inkpulse?" confirmation card as an opaque sticker directly above the stationary Quit row without clipping or shifting menu height
+- CPU & motherboard sensors: added AMD Zen 4/5 SMU (`VDDCR`, `Core Power`, `TDC`, `EDC`, CPU sub-hardware) and Gigabyte AM5 ITE Super I/O `VIN0` fallback support so `Vcore` reads accurately when running as administrator with PawnIO
+
 ## 0.1.2 - 2026-12-11
 
 - Switches: aligned `InkSwitch` (52×30 track, 20×20 concentric knob) and `InkTraySwitch` (48×28 track, 18×18 concentric knob) with right-aligned checked margins and a crisp 1.5 px light-theme off-knob outline so checked switch knobs are never clipped on the right
