@@ -2,6 +2,13 @@
 
 Release notes for each Inkpulse version, newest first. Added by the release script.
 
+## 0.1.5 - 2026-12-11
+
+- Overlay drag & lock companion: replaced the embedded top drag bar with a smart-positioned floating companion window ("Hold overlay to drag" hint + 1-click Lock button) that adapts to screen quadrant and overlay aspect ratio, enforced strict screen-edge clamping so the overlay never moves off-screen, and enabled flush `Y = 0` top-edge placement and bottom-right corner drag-resizing
+- Precision desktop positioning: added a "Flush to screen edge" (`0 px` margin) toggle alongside the 6 preset spots, 1-click Horizontal Center / Vertical Center and single-axis edge-snap buttons, an interactive Desktop Position Mini-Map showing live pixel distances to all 4 screen edges, and manual `X` / `Y` target coordinate inputs
+- Custom overlay layout & style studio: added independent readout font size (`9–28 px`), custom width & height (`Auto` or exact DIPs), spacing & padding controls, 1-click sharp (`0 px`) vs rounded corner presets, adjustable border thickness (`0.5–6.0 px`), interactive ColorPicker flyouts for background/border/value/label/accent colors, pointer drag-and-drop list sorting, and a 2D multi-row Custom Layout Studio
+- Settings: moved the "Check GitHub for new releases" auto-update toggle from General into the About Inkpulse card
+
 ## 0.1.4 - 2026-12-11
 
 - In-game overlay mode: added a native DirectX 11 and DirectX 12 (`D3D11On12`) graphics hook (`InkpulseOverlay64/32.dll` + `WH_GETMESSAGE` helpers) that streams the live HUD via lock-free shared memory inside fullscreen and exclusive-fullscreen games, with QPC FPS / 1% Low / frame-time telemetry fallback, seamless desktop handoff, an opt-in game `.exe` whitelist with 1-click running-window detection, and an Anti-Cheat Guard that automatically skips protected competitive titles
