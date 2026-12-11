@@ -2,6 +2,12 @@
 
 Release notes for each Inkpulse version, newest first. Added by the release script.
 
+## 0.1.1 - 2026-12-11
+
+- Theme & accent colours: switching the accent colour now updates the entire app immediately in place across Solid and Glass materials in both Dark and Light themes, including the title and status bar edges, Home and CPU cards, sparklines and thread tiles, Fans & board team tags, sliders, search highlights, pin buttons, the taskbar pill and right-click chooser, the tray icon, and the window icon
+- Processes: added a full live process manager page (from Home › Who's busy, Ctrl K, or the tray menu) with instant search, grouped expandable apps or flat PID view, live CPU/GPU/RAM/Disk/Network sorting, WMI-free executable path and command-line inspection, safe End process / End process tree termination with critical-process protection, Priority classes, EcoQoS Efficiency mode, and topology-aware CPU core affinity
+- Taskbar control & status bar: locked per-sensor slot widths with worst-case monospace templates so the taskbar pill and bottom status chips never jitter horizontally when digit counts change
+
 ## 0.1.0 - 2026-12-11
 
 - First public release of Inkpulse: live Windows hardware and system monitoring for CPU, GPU, memory, NVMe/SATA drives, motherboard fans and voltages, physical network adapters, power/battery, and busiest processes
