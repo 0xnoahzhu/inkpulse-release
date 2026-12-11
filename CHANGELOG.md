@@ -2,6 +2,11 @@
 
 Release notes for each Inkpulse version, newest first. Added by the release script.
 
+## 0.1.8 - 2026-12-11
+
+- Zero-prompt administrator auto-start: added "Run as administrator" in Settings › General (aligned with Inkway's TUN elevation), automatically registering a `RunLevelHighest` Windows Task Scheduler logon task so motherboard fans, CPU SMU temperatures/power and ETW FPS work immediately at sign-in without a UAC prompt
+- Seamless elevation handover & updates: pre-window `--takeover` elevation handover on manual launch, zero-prompt window activation across UAC when already running in the tray, and preserved administrator elevation across silent in-app updates
+
 ## 0.1.7 - 2026-12-11
 
 - Tray & taskbar hover cards: removed redundant "Right-click for the menu" and "Click to open · right-click to choose what shows" hint lines so hover tooltips and cards display clean telemetry readings only
