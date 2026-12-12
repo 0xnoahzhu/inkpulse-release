@@ -2,6 +2,10 @@
 
 Release notes for each Inkpulse version, newest first. Added by the release script.
 
+## 0.1.9 - 2026-12-12
+
+- Taskbar fullscreen avoidance & layer control: anchored the taskbar pill directly on the Windows taskbar Z-order band and added a 3-mode "Window layer" setting ("Follow taskbar", "Lower in fullscreen", "Always on top") so the pill automatically hides and yields clicks during fullscreen games/videos or auto-hidden taskbars
+
 ## 0.1.8 - 2026-12-11
 
 - Zero-prompt administrator auto-start: added "Run as administrator" in Settings › General (aligned with Inkway's TUN elevation), automatically registering a `RunLevelHighest` Windows Task Scheduler logon task so motherboard fans, CPU SMU temperatures/power and ETW FPS work immediately at sign-in without a UAC prompt
